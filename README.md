@@ -31,7 +31,7 @@ judgment, and practical next steps.
 - Accessibility: dyslexia-friendly mode, icons, reduced motion
 
 ## Status
-🚧 Hackathon prototype in progress — actively iterating.
+🚧 Actively iterating.
 
 Built by Denise Mathews
 
